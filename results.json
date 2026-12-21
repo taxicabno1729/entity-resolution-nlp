@@ -1,0 +1,256 @@
+{
+  "config": {
+    "seed": 21,
+    "test_fraction": 0.4,
+    "precision_floor": 0.95,
+    "split": "stratified by pair_type, 60/40; thresholds chosen on train only",
+    "normalisation": "accent-fold, lowercase, punctuation->space, drop legal suffixes (ltd limited llc gmbh inc plc co corp), & -> and, intl -> international",
+    "tfidf": "char 3-5 grams of normalised names, IDF fit on train names only"
+  },
+  "dataset": {
+    "n_pairs": 436,
+    "n_matches": 277,
+    "n_non_matches": 159,
+    "match_rate": 0.6353,
+    "pair_type_counts": {
+      "abbreviation": 33,
+      "diacritic": 33,
+      "initial": 37,
+      "legal_suffix": 39,
+      "nickname": 30,
+      "punctuation": 40,
+      "random": 40,
+      "same_first": 39,
+      "same_stem": 40,
+      "same_surname": 40,
+      "token_order": 39,
+      "transliteration": 26
+    }
+  },
+  "split": {
+    "train": 261,
+    "test": 175
+  },
+  "methods": {
+    "token_sort_ratio": {
+      "threshold": 0.7619,
+      "train": {
+        "precision": 0.9873,
+        "recall": 0.9337,
+        "f1": 0.9598
+      },
+      "test": {
+        "precision": 1.0,
+        "recall": 0.8919,
+        "f1": 0.9429,
+        "roc_auc": 0.9638,
+        "recall_by_pair_type": {
+          "abbreviation": 1.0,
+          "diacritic": 1.0,
+          "initial": 0.6667,
+          "legal_suffix": 1.0,
+          "nickname": 0.4167,
+          "punctuation": 1.0,
+          "token_order": 1.0,
+          "transliteration": 1.0
+        }
+      },
+      "recall_at_95pct_precision": {
+        "threshold": 0.7368,
+        "train_precision": 0.9512,
+        "train_recall": 0.9398,
+        "test_precision": 0.9902,
+        "test_recall": 0.9099
+      }
+    },
+    "jaro_winkler": {
+      "threshold": 0.4806,
+      "train": {
+        "precision": 0.6443,
+        "recall": 0.9819,
+        "f1": 0.778
+      },
+      "test": {
+        "precision": 0.6364,
+        "recall": 0.9459,
+        "f1": 0.7609,
+        "roc_auc": 0.778,
+        "recall_by_pair_type": {
+          "abbreviation": 1.0,
+          "diacritic": 1.0,
+          "initial": 1.0,
+          "legal_suffix": 1.0,
+          "nickname": 1.0,
+          "punctuation": 1.0,
+          "token_order": 0.625,
+          "transliteration": 1.0
+        }
+      },
+      "recall_at_95pct_precision": {
+        "threshold": 0.8847,
+        "train_precision": 0.9533,
+        "train_recall": 0.6145,
+        "test_precision": 0.9583,
+        "test_recall": 0.6216
+      }
+    },
+    "tfidf_char_ngram": {
+      "threshold": 0.3641,
+      "train": {
+        "precision": 0.8187,
+        "recall": 0.8434,
+        "f1": 0.8309
+      },
+      "test": {
+        "precision": 0.7826,
+        "recall": 0.973,
+        "f1": 0.8675,
+        "roc_auc": 0.9146,
+        "recall_by_pair_type": {
+          "abbreviation": 1.0,
+          "diacritic": 1.0,
+          "initial": 1.0,
+          "legal_suffix": 1.0,
+          "nickname": 0.9167,
+          "punctuation": 1.0,
+          "token_order": 0.875,
+          "transliteration": 1.0
+        }
+      },
+      "recall_at_95pct_precision": {
+        "threshold": 0.5143,
+        "train_precision": 0.9794,
+        "train_recall": 0.5723,
+        "test_precision": 0.9062,
+        "test_recall": 0.7838
+      }
+    },
+    "sentence_transformer": {
+      "threshold": 0.7272,
+      "train": {
+        "precision": 0.8342,
+        "recall": 0.9699,
+        "f1": 0.8969
+      },
+      "test": {
+        "precision": 0.8306,
+        "recall": 0.9279,
+        "f1": 0.8766,
+        "roc_auc": 0.9319,
+        "recall_by_pair_type": {
+          "abbreviation": 0.8462,
+          "diacritic": 0.9231,
+          "initial": 0.6667,
+          "legal_suffix": 1.0,
+          "nickname": 1.0,
+          "punctuation": 1.0,
+          "token_order": 1.0,
+          "transliteration": 1.0
+        }
+      },
+      "recall_at_95pct_precision": {
+        "threshold": 0.8634,
+        "train_precision": 0.9538,
+        "train_recall": 0.747,
+        "test_precision": 0.9451,
+        "test_recall": 0.7748
+      }
+    }
+  },
+  "best_method": "token_sort_ratio",
+  "hybrid": {
+    "rule": "token_sort_ratio >= t_ts OR sentence_transformer >= t_st",
+    "thresholds": {
+      "token_sort_ratio": 0.7619,
+      "sentence_transformer": 0.8634
+    },
+    "selection": "t_ts is the train F1-optimal token-sort threshold; t_st is the train threshold reaching 95% precision for the bi-encoder; no test labels used",
+    "train": {
+      "tp": 158,
+      "fp": 8,
+      "fn": 8,
+      "tn": 87,
+      "precision": 0.9518,
+      "recall": 0.9518,
+      "f1": 0.9518
+    },
+    "test": {
+      "tp": 105,
+      "fp": 5,
+      "fn": 6,
+      "tn": 59,
+      "precision": 0.9545,
+      "recall": 0.9459,
+      "f1": 0.9502
+    }
+  },
+  "sentence_transformer": {
+    "available": true,
+    "reason": null,
+    "model": "all-MiniLM-L6-v2"
+  },
+  "blocking": {
+    "token_prefix3": {
+      "scheme": "prefix_keys",
+      "unique_names": 718,
+      "all_pairs": 257403,
+      "candidate_pairs": 17676,
+      "pair_reduction": 0.9313,
+      "blocking_recall": 1.0,
+      "missed_positive_pairs": 0
+    },
+    "soundex_per_token": {
+      "scheme": "soundex_keys",
+      "unique_names": 718,
+      "all_pairs": 257403,
+      "candidate_pairs": 17723,
+      "pair_reduction": 0.9311,
+      "blocking_recall": 1.0,
+      "missed_positive_pairs": 0
+    }
+  },
+  "error_analysis": {
+    "method": "token_sort_ratio",
+    "threshold": 0.7619,
+    "fn_count": 12,
+    "fp_count": 0,
+    "fn_by_pair_type": {
+      "initial": 5,
+      "nickname": 7
+    },
+    "fp_by_pair_type": {},
+    "fn_examples": [
+      {
+        "name_a": "William Tanaka",
+        "name_b": "Bill Tanaka",
+        "pair_type": "nickname",
+        "score": 0.48
+      },
+      {
+        "name_a": "William Okafor",
+        "name_b": "Bill Okafor",
+        "pair_type": "nickname",
+        "score": 0.48
+      },
+      {
+        "name_a": "J\u00fcrgen Nowak",
+        "name_b": "J. Nowak",
+        "pair_type": "initial",
+        "score": 0.7368
+      },
+      {
+        "name_a": "Margaret Garc\u00eda",
+        "name_b": "M. Garc\u00eda",
+        "pair_type": "initial",
+        "score": 0.6957
+      },
+      {
+        "name_a": "Robert Garc\u00eda",
+        "name_b": "Bob Garc\u00eda",
+        "pair_type": "nickname",
+        "score": 0.5217
+      }
+    ],
+    "fp_examples": []
+  }
+}

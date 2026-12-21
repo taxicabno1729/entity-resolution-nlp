@@ -1,0 +1,437 @@
+pair_id,name_a,name_b,label,pair_type
+0001,Laura Alvarez,Laura Johnson,0,same_first
+0002,Hannah Tanaka,Hannah Ivanov,0,same_first
+0003,James Chen,"Chen, James",1,token_order
+0004,Stark Systems Co,Zenith Ventures Co,0,random
+0005,Zoë Smith,Z. Smith,1,initial
+0006,Hannah Smith,"Smith, Hannah",1,token_order
+0007,Andrés Kaur,Andres Kaur,1,diacritic
+0008,Zenith Logistics Co,Zenith Partners Corp,0,same_stem
+0009,Margaret Rossi,"Rossi, Margaret",1,token_order
+0010,François Okafor,Francois Okafor,1,diacritic
+0011,Halcyon International LLC,Halcyon Intl LLC,1,abbreviation
+0012,John Chen,J. Chen,1,initial
+0013,Cyberdyne Ventures PLC,Cyberdyne Holdings Co,0,same_stem
+0014,José Rossi,Robert Rossi,0,same_surname
+0015,Tyrell Ventures GmbH,Tyrell Ventures,1,legal_suffix
+0016,Soylent Systems Corp,Soylent Systems Limited,1,legal_suffix
+0017,Globex Capital Inc,Tyrell International Corp,0,random
+0018,Daniel Alvarez,Daniel Hernández,0,same_first
+0019,Acme Trading Co,Acme International GmbH,0,same_stem
+0020,Cyberdyne Logistics PLC,Cyberdyne Ventures Co,0,same_stem
+0021,Evergreen International Inc,Evergreen Intl Inc,1,abbreviation
+0022,Jürgen Kowalski,Jurgen Kowalski,1,diacritic
+0023,Laura Müller,Mohammed Müller,0,same_surname
+0024,Evergreen International Corp,Evergreen Intl Corp,1,abbreviation
+0025,Katherine García,Katherine Garcia,1,diacritic
+0026,Łukasz Johnson,Ł. Johnson,1,initial
+0027,Peter Tanaka,Peter García,0,same_first
+0028,Globex Capital Limited,Sofia Brennan,0,random
+0029,Stark Systems Inc,Stark-Systems Inc.,1,punctuation
+0030,Oscorp Systems Co,Oscorp Trading LLC,0,same_stem
+0031,Cyberdyne Ventures Co,Cyberdyne Ventures Limited,1,legal_suffix
+0032,Mohammed Ivanov,Michael Ivanov,0,same_surname
+0033,William Rossi,"Rossi, William",1,token_order
+0034,Hooli International Limited,Hooli Intl Limited,1,abbreviation
+0035,Northwind Holdings Limited,Northwind Logistics Inc,0,same_stem
+0036,Vandelay International Limited,Vandelay International,1,legal_suffix
+0037,Vandelay Partners Co,Vandelay Partners,1,legal_suffix
+0038,François Hernández,"Hernández, François",1,token_order
+0039,Aperture Systems Ltd,Northwind Capital LLC,0,random
+0040,John Chen,"Chen, John",1,token_order
+0041,William Alvarez,Bill Alvarez,1,nickname
+0042,Mohammed Chen,John Chen,0,same_surname
+0043,Umbrella Capital Corp,Umbrella Capital,1,legal_suffix
+0044,Andrés Rossi,Andrés Okafor,0,same_first
+0045,Evergreen Holdings Inc,"Evergreen, Holdings, Inc",1,punctuation
+0046,Daniel Kaur,Dan Kaur,1,nickname
+0047,William Johnson,Bill Johnson,1,nickname
+0048,Sergei Hernández,S. Hernández,1,initial
+0049,Umbrella Trading Corp,Umbrella Systems Limited,0,same_stem
+0050,Andrés Müller,Zoë Müller,0,same_surname
+0051,Sergei Kowalski,Sergey Kowalski,1,transliteration
+0052,Zoë Smith,"Smith, Zoë",1,token_order
+0053,Acme International Limited,Acme Intl Limited,1,abbreviation
+0054,Meridian Trading Co,"Meridian, Trading, Co",1,punctuation
+0055,Initech International Inc,Initech Intl Inc,1,abbreviation
+0056,Aleksandr Rossi,A. Rossi,1,initial
+0057,José Smith,Michael Smith,0,same_surname
+0058,Wayne Ventures GmbH,"Wayne, Ventures, GmbH",1,punctuation
+0059,Evergreen Capital Ltd,Evergreen Capital,1,legal_suffix
+0060,William Tanaka,Bill Tanaka,1,nickname
+0061,Laura Hernández,Laura Hernandez,1,diacritic
+0062,Globex Ventures LLC,Globex Logistics Ltd,0,same_stem
+0063,Margaret Tanaka,Margaret Kowalski,0,same_first
+0064,Globex Logistics Corp,Globex-Logistics Corp.,1,punctuation
+0065,Oscorp Systems Ltd,"Oscorp, Systems, Ltd",1,punctuation
+0066,Sergei Nowak,Sergey Nowak,1,transliteration
+0067,Jürgen Dubois,J. Dubois,1,initial
+0068,Vandelay Logistics Ltd,"Vandelay, Logistics, Ltd",1,punctuation
+0069,Andrés Okafor,Andres Okafor,1,diacritic
+0070,Mohammed Rossi,Muhammad Rossi,1,transliteration
+0071,Jürgen Müller,J. Müller,1,initial
+0072,Northwind Ventures GmbH,Northwind Trading Limited,0,same_stem
+0073,Katherine Ivanov,Kate Ivanov,1,nickname
+0074,Tyrell Capital Co,Tyrell-Capital Co.,1,punctuation
+0075,James Kowalski,"Kowalski, James",1,token_order
+0076,Stark International Co,Stark Ventures GmbH,0,same_stem
+0077,Margaret Alvarez,"Alvarez, Margaret",1,token_order
+0078,Initech Logistics PLC,Initech-Logistics PLC.,1,punctuation
+0079,Cyberdyne International LLC,Cyberdyne Intl LLC,1,abbreviation
+0080,Initech Logistics Limited,Initech-Logistics Limited.,1,punctuation
+0081,José García,José Dubois,0,same_first
+0082,Mohammed Dubois,Muhammad Dubois,1,transliteration
+0083,Initech Logistics Inc,Initech Partners Co,0,same_stem
+0084,Vandelay Holdings Limited,Vandelay International Inc,0,same_stem
+0085,Vandelay International PLC,Vandelay Intl PLC,1,abbreviation
+0086,Daniel Kowalski,Daniel Chen,0,same_first
+0087,Initech International Inc,Jürgen Kowalski,0,random
+0088,John Brennan,John Johnson,0,same_first
+0089,Robert Müller,R. Müller,1,initial
+0090,Daniel Dubois,Dan Dubois,1,nickname
+0091,Margaret Ivanov,"Ivanov, Margaret",1,token_order
+0092,Aleksandr Smith,Alexander Smith,1,transliteration
+0093,Michael Okafor,Mike Okafor,1,nickname
+0094,Mohammed Rossi,Mohammed Chen,0,same_first
+0095,William Okafor,Bill Okafor,1,nickname
+0096,Laura Kowalski,L. Kowalski,1,initial
+0097,Initech Systems LLC,Vandelay Capital LLC,0,random
+0098,Wayne International GmbH,Wayne International Limited,1,legal_suffix
+0099,Robert Tanaka,Bob Tanaka,1,nickname
+0100,Jürgen Nowak,J. Nowak,1,initial
+0101,Halcyon Capital Ltd,Halcyon Capital,1,legal_suffix
+0102,Aleksandr Johnson,Aleksandr García,0,same_first
+0103,Łukasz Müller,Łukasz Nowak,0,same_first
+0104,Aleksandr Johnson,Alexander Johnson,1,transliteration
+0105,José Kaur,Jose Kaur,1,diacritic
+0106,Margaret García,M. García,1,initial
+0107,Katherine Dubois,Kate Dubois,1,nickname
+0108,Evergreen International PLC,Evergreen Holdings Limited,0,same_stem
+0109,Stark Systems Corp,Peter Johnson,0,random
+0110,Oscorp Logistics Limited,Oscorp Logistics,1,legal_suffix
+0111,Tyrell Holdings PLC,"Tyrell, Holdings, PLC",1,punctuation
+0112,William Nowak,W. Nowak,1,initial
+0113,Zoë Kaur,José Kaur,0,same_surname
+0114,Aleksandr Okafor,Alexander Okafor,1,transliteration
+0115,Aperture International Inc,Aperture Intl Inc,1,abbreviation
+0116,Globex Logistics Inc,Globex-Logistics Inc.,1,punctuation
+0117,Andrés Chen,"Chen, Andrés",1,token_order
+0118,Sergei Chen,Sergey Chen,1,transliteration
+0119,Thomas Alvarez,Łukasz Alvarez,0,same_surname
+0120,Globex Capital Inc,Globex Holdings Limited,0,same_stem
+0121,Margaret Kowalski,Andrés Kowalski,0,same_surname
+0122,Acme Ventures LLC,Northwind Partners Inc,0,random
+0123,Soylent International PLC,Soylent Intl PLC,1,abbreviation
+0124,Wayne International LLC,Wayne Intl LLC,1,abbreviation
+0125,Northwind Holdings Limited,Northwind International Co,0,same_stem
+0126,James Tanaka,"Tanaka, James",1,token_order
+0127,Acme Systems GmbH,Acme Systems,1,legal_suffix
+0128,Soylent Holdings Co,Soylent Holdings Limited,1,legal_suffix
+0129,Vandelay Holdings Inc,Oscorp Systems Ltd,0,random
+0130,Vandelay Logistics Ltd,Vandelay Logistics Limited,1,legal_suffix
+0131,Tyrell Partners Inc,Andrés Kowalski,0,random
+0132,Evergreen Holdings Ltd,Evergreen Systems Corp,0,same_stem
+0133,José Kowalski,"Kowalski, José",1,token_order
+0134,Oscorp Systems PLC,Oscorp-Systems PLC.,1,punctuation
+0135,Umbrella Capital PLC,Umbrella Capital,1,legal_suffix
+0136,Zenith Trading Co,Tyrell Systems Inc,0,random
+0137,Aperture Logistics Limited,Acme Systems GmbH,0,random
+0138,Robert García,Bob García,1,nickname
+0139,Jane Tanaka,Jane Kaur,0,same_first
+0140,Daniel Rossi,"Rossi, Daniel",1,token_order
+0141,John Müller,"Müller, John",1,token_order
+0142,John Rossi,J. Rossi,1,initial
+0143,William Kaur,Bill Kaur,1,nickname
+0144,Aleksandr García,Aleksandr Brennan,0,same_first
+0145,Jürgen Smith,Jurgen Smith,1,diacritic
+0146,William Rossi,Bill Rossi,1,nickname
+0147,Cyberdyne Trading Inc,Cyberdyne-Trading Inc.,1,punctuation
+0148,Jürgen Hernández,Mohammed Hernández,0,same_surname
+0149,Globex Capital Corp,Globex Partners Ltd,0,same_stem
+0150,Oscorp Ventures Ltd,"Oscorp, Ventures, Ltd",1,punctuation
+0151,Sergei Kaur,Sergey Kaur,1,transliteration
+0152,Mohammed Hernández,Mohammed Hernandez,1,diacritic
+0153,Zoë Ivanov,Zoe Ivanov,1,diacritic
+0154,Mohammed Alvarez,Muhammad Alvarez,1,transliteration
+0155,Vandelay Holdings Ltd,Vandelay Holdings Limited,1,legal_suffix
+0156,Oscorp Partners Co,Oscorp Partners Limited,1,legal_suffix
+0157,Jane Brennan,J. Brennan,1,initial
+0158,Hooli Systems PLC,Thomas Smith,0,random
+0159,Stark Partners Co,Acme Ventures Ltd,0,random
+0160,Wayne Logistics PLC,Wayne Logistics,1,legal_suffix
+0161,Soylent Systems PLC,Soylent Systems Limited,1,legal_suffix
+0162,John Johnson,John Müller,0,same_first
+0163,Daniel Kowalski,Dan Kowalski,1,nickname
+0164,Laura Rossi,L. Rossi,1,initial
+0165,Robert Alvarez,Bob Alvarez,1,nickname
+0166,Peter Brennan,Peter Johnson,0,same_first
+0167,Initech International Corp,Initech Intl Corp,1,abbreviation
+0168,Zoë Tanaka,Z. Tanaka,1,initial
+0169,Acme International GmbH,Acme Intl GmbH,1,abbreviation
+0170,William Hernández,William Hernandez,1,diacritic
+0171,Wayne Logistics PLC,Wayne Logistics Limited,1,legal_suffix
+0172,Hooli International LLC,Hooli Intl LLC,1,abbreviation
+0173,Elizabeth Johnson,Robert Johnson,0,same_surname
+0174,Globex Ventures LLC,Globex Logistics Inc,0,same_stem
+0175,Sergei Kaur,"Kaur, Sergei",1,token_order
+0176,Zenith International Corp,Soylent Logistics PLC,0,random
+0177,José Müller,Jose Muller,1,diacritic
+0178,Peter Hernández,Daniel Hernández,0,same_surname
+0179,Hooli Ventures Limited,Hooli Ventures,1,legal_suffix
+0180,Mohammed Müller,Mohammed Muller,1,diacritic
+0181,Laura Dubois,José Dubois,0,same_surname
+0182,Sergei Johnson,Sofia Johnson,0,same_surname
+0183,Hooli Systems Limited,Łukasz Tanaka,0,random
+0184,Wayne International GmbH,Wayne Logistics Corp,0,same_stem
+0185,Zoë García,Z. García,1,initial
+0186,Aleksandr Dubois,Alexander Dubois,1,transliteration
+0187,Hannah Nowak,Daniel Nowak,0,same_surname
+0188,Umbrella Trading LLC,Umbrella Trading Limited,1,legal_suffix
+0189,Stark Partners Corp,"Stark, Partners, Corp",1,punctuation
+0190,John Kaur,"Kaur, John",1,token_order
+0191,Hooli International GmbH,Hooli Intl GmbH,1,abbreviation
+0192,Wayne Logistics Limited,Wayne Trading Ltd,0,same_stem
+0193,Katherine Brennan,"Brennan, Katherine",1,token_order
+0194,Andrés Müller,Andrés Tanaka,0,same_first
+0195,Thomas Brennan,T. Brennan,1,initial
+0196,Aperture International Corp,Aperture Intl Corp,1,abbreviation
+0197,François Johnson,Francois Johnson,1,diacritic
+0198,Jane Chen,Jane Ivanov,0,same_first
+0199,Peter Okafor,P. Okafor,1,initial
+0200,Zenith Holdings Inc,"Zenith, Holdings, Inc",1,punctuation
+0201,Elizabeth Johnson,Liz Johnson,1,nickname
+0202,Peter Alvarez,Peter García,0,same_first
+0203,Acme Ventures PLC,Meridian Trading Ltd,0,random
+0204,Thomas Johnson,Tom Johnson,1,nickname
+0205,Aleksandr Chen,Aleksandr Kaur,0,same_first
+0206,Sofia Müller,"Müller, Sofia",1,token_order
+0207,François Rossi,F. Rossi,1,initial
+0208,Wayne Holdings Inc,"Wayne, Holdings, Inc",1,punctuation
+0209,Daniel Dubois,"Dubois, Daniel",1,token_order
+0210,Sergei Ivanov,Sergey Ivanov,1,transliteration
+0211,Robert García,Robert Garcia,1,diacritic
+0212,Globex International LLC,Globex Intl LLC,1,abbreviation
+0213,Evergreen Ventures GmbH,Vandelay Ventures Co,0,random
+0214,François Alvarez,"Alvarez, François",1,token_order
+0215,François Müller,Francois Muller,1,diacritic
+0216,Stark International Limited,Vandelay Capital LLC,0,random
+0217,Robert Tanaka,"Tanaka, Robert",1,token_order
+0218,Elizabeth Rossi,"Rossi, Elizabeth",1,token_order
+0219,Oscorp Systems Corp,Umbrella Ventures Corp,0,random
+0220,Stark Holdings LLC,Stark International Inc,0,same_stem
+0221,Mohammed Smith,Muhammad Smith,1,transliteration
+0222,Andrés Kaur,A. Kaur,1,initial
+0223,François Nowak,Daniel Nowak,0,same_surname
+0224,Jürgen Rossi,John Rossi,0,same_surname
+0225,John Johnson,"Johnson, John",1,token_order
+0226,Halcyon Trading Limited,Umbrella Trading GmbH,0,random
+0227,Robert Kaur,Michael Kaur,0,same_surname
+0228,Jane Tanaka,Thomas Tanaka,0,same_surname
+0229,Łukasz Kowalski,Lukasz Kowalski,1,diacritic
+0230,Daniel Ivanov,Dan Ivanov,1,nickname
+0231,Vandelay Trading Limited,Vandelay Holdings GmbH,0,same_stem
+0232,Sergei Chen,"Chen, Sergei",1,token_order
+0233,Aleksandr Ivanov,Alexander Ivanov,1,transliteration
+0234,James Chen,James Brennan,0,same_first
+0235,Sergei García,S. García,1,initial
+0236,Hooli Trading Inc,Halcyon Capital Co,0,random
+0237,Wayne Ventures Ltd,"Wayne, Ventures, Ltd",1,punctuation
+0238,Daniel Kowalski,"Kowalski, Daniel",1,token_order
+0239,Mohammed Müller,William Müller,0,same_surname
+0240,Initech International Ltd,Initech International Limited,1,legal_suffix
+0241,Zoë Hernández,Peter Hernández,0,same_surname
+0242,Soylent Holdings Corp,Soylent Partners Inc,0,same_stem
+0243,Margaret Tanaka,José Tanaka,0,same_surname
+0244,Jürgen Tanaka,J. Tanaka,1,initial
+0245,Andrés García,Aleksandr García,0,same_surname
+0246,Stark International GmbH,Stark Intl GmbH,1,abbreviation
+0247,Jürgen Nowak,Jurgen Nowak,1,diacritic
+0248,Jane Tanaka,"Tanaka, Jane",1,token_order
+0249,Soylent International Limited,Soylent Intl Limited,1,abbreviation
+0250,Meridian Capital Inc,Meridian Systems Co,0,same_stem
+0251,José Rossi,Thomas Rossi,0,same_surname
+0252,Peter Chen,Laura Chen,0,same_surname
+0253,Zoë Dubois,Zoe Dubois,1,diacritic
+0254,Oscorp Ventures LLC,Oscorp Ventures Limited,1,legal_suffix
+0255,Elizabeth Johnson,Andrés Johnson,0,same_surname
+0256,Acme Capital Co,Acme Logistics Corp,0,same_stem
+0257,Elizabeth Müller,"Müller, Elizabeth",1,token_order
+0258,Cyberdyne Trading PLC,"Cyberdyne, Trading, PLC",1,punctuation
+0259,Sofia Johnson,Sofia Hernández,0,same_first
+0260,Evergreen Systems GmbH,"Evergreen, Systems, GmbH",1,punctuation
+0261,Sergei García,Sergey García,1,transliteration
+0262,Sofia Brennan,Robert Brennan,0,same_surname
+0263,Andrés Kowalski,"Kowalski, Andrés",1,token_order
+0264,Sergei Dubois,Sergey Dubois,1,transliteration
+0265,Zenith Ventures Co,Zenith-Ventures Co.,1,punctuation
+0266,Cyberdyne Logistics GmbH,"Cyberdyne, Logistics, GmbH",1,punctuation
+0267,Łukasz Brennan,Lukasz Brennan,1,diacritic
+0268,Elizabeth Hernández,Liz Hernández,1,nickname
+0269,Initech International LLC,Initech Intl LLC,1,abbreviation
+0270,Aleksandr Okafor,James Okafor,0,same_surname
+0271,Sofia Chen,Sofia Kaur,0,same_first
+0272,Umbrella Trading PLC,Umbrella Trading Limited,1,legal_suffix
+0273,Soylent Systems GmbH,Soylent-Systems GmbH.,1,punctuation
+0274,Mohammed Chen,Muhammad Chen,1,transliteration
+0275,Robert Dubois,Aleksandr Dubois,0,same_surname
+0276,Zenith Capital PLC,Zenith Capital Limited,1,legal_suffix
+0277,Robert Kowalski,Robert Okafor,0,same_first
+0278,Mohammed Johnson,Sofia Johnson,0,same_surname
+0279,François Okafor,F. Okafor,1,initial
+0280,Michael Kowalski,Michael García,0,same_first
+0281,Elizabeth Kaur,Elizabeth Nowak,0,same_first
+0282,José Nowak,"Nowak, José",1,token_order
+0283,Mohammed Kaur,Muhammad Kaur,1,transliteration
+0284,Northwind International LLC,Northwind Intl LLC,1,abbreviation
+0285,Zenith International Limited,Zenith Intl Limited,1,abbreviation
+0286,Acme Logistics Co,Acme Ventures GmbH,0,same_stem
+0287,Hannah Brennan,Hannah Kaur,0,same_first
+0288,Daniel Alvarez,Daniel Nowak,0,same_first
+0289,José Smith,Jose Smith,1,diacritic
+0290,Hannah García,Hannah Dubois,0,same_first
+0291,Vandelay International Co,"Vandelay, International, Co",1,punctuation
+0292,Robert Okafor,Bob Okafor,1,nickname
+0293,Aleksandr Hernández,Alexander Hernández,1,transliteration
+0294,Initech Capital LLC,Initech International Limited,0,same_stem
+0295,Thomas Smith,William Smith,0,same_surname
+0296,Hooli Systems GmbH,Hooli-Systems GmbH.,1,punctuation
+0297,Michael Johnson,Mike Johnson,1,nickname
+0298,Soylent Systems GmbH,"Soylent, Systems, GmbH",1,punctuation
+0299,Hooli Ventures LLC,Vandelay Trading Inc,0,random
+0300,Jane Kowalski,Margaret Kowalski,0,same_surname
+0301,Stark Capital Ltd,Stark Logistics PLC,0,same_stem
+0302,Vandelay Holdings GmbH,José Rossi,0,random
+0303,Laura Okafor,"Okafor, Laura",1,token_order
+0304,Northwind Partners GmbH,Northwind Logistics Corp,0,same_stem
+0305,François Chen,François Brennan,0,same_first
+0306,Laura Kowalski,"Kowalski, Laura",1,token_order
+0307,Umbrella Partners LLC,Umbrella Partners Limited,1,legal_suffix
+0308,José García,Jose Garcia,1,diacritic
+0309,Halcyon Holdings Co,Halcyon Holdings Limited,1,legal_suffix
+0310,Initech International Limited,Initech Intl Limited,1,abbreviation
+0311,Meridian Holdings PLC,Meridian Holdings,1,legal_suffix
+0312,Initech Capital Inc,Globex International Limited,0,random
+0313,Daniel Müller,Dan Müller,1,nickname
+0314,Aperture International Inc,Vandelay Ventures Inc,0,random
+0315,Łukasz Hernández,Łukasz García,0,same_first
+0316,Globex Holdings Co,Laura Ivanov,0,random
+0317,James Brennan,J. Brennan,1,initial
+0318,Margaret Okafor,Maggie Okafor,1,nickname
+0319,Evergreen Capital Ltd,Evergreen Capital Limited,1,legal_suffix
+0320,Evergreen Ventures PLC,Mohammed Alvarez,0,random
+0321,Umbrella Logistics GmbH,Umbrella Logistics Limited,1,legal_suffix
+0322,François Chen,François Hernández,0,same_first
+0323,Aleksandr Chen,Alexander Chen,1,transliteration
+0324,Oscorp Systems PLC,Stark Systems PLC,0,random
+0325,Soylent Capital Ltd,"Soylent, Capital, Ltd",1,punctuation
+0326,Acme Holdings GmbH,Hooli Ventures Co,0,random
+0327,Globex Ventures LLC,Globex-Ventures LLC.,1,punctuation
+0328,Hannah Chen,H. Chen,1,initial
+0329,Hooli Holdings PLC,Globex Logistics Co,0,random
+0330,Andrés Nowak,Andres Nowak,1,diacritic
+0331,Aperture International PLC,Aperture Intl PLC,1,abbreviation
+0332,Mohammed Okafor,Muhammad Okafor,1,transliteration
+0333,Stark International Limited,Stark Intl Limited,1,abbreviation
+0334,Robert Hernández,R. Hernández,1,initial
+0335,Thomas Kowalski,Tom Kowalski,1,nickname
+0336,James Hernández,J. Hernández,1,initial
+0337,José Rossi,Jose Rossi,1,diacritic
+0338,Łukasz Tanaka,Lukasz Tanaka,1,diacritic
+0339,Mohammed Ivanov,John Ivanov,0,same_surname
+0340,Sergei Hernández,Sergey Hernández,1,transliteration
+0341,Andrés Hernández,"Hernández, Andrés",1,token_order
+0342,Zenith Partners PLC,Zenith Partners,1,legal_suffix
+0343,Katherine Tanaka,K. Tanaka,1,initial
+0344,Meridian Trading Ltd,Globex Holdings Limited,0,random
+0345,Jane Tanaka,J. Tanaka,1,initial
+0346,Tyrell Capital Corp,Tyrell Capital,1,legal_suffix
+0347,José García,José Okafor,0,same_first
+0348,Vandelay Systems Corp,Soylent Holdings Limited,0,random
+0349,Mohammed Brennan,Muhammad Brennan,1,transliteration
+0350,Stark Systems Co,Stark International Limited,0,same_stem
+0351,Halcyon International Ltd,Halcyon Intl Ltd,1,abbreviation
+0352,Wayne International Limited,Wayne Intl Limited,1,abbreviation
+0353,Globex Trading Ltd,Tyrell Holdings PLC,0,random
+0354,Margaret Tanaka,Sergei Tanaka,0,same_surname
+0355,Soylent Ventures LLC,Soylent-Ventures LLC.,1,punctuation
+0356,Zenith Holdings Inc,Zenith Ventures PLC,0,same_stem
+0357,Łukasz Nowak,"Nowak, Łukasz",1,token_order
+0358,Robert Dubois,William Dubois,0,same_surname
+0359,Jürgen Rossi,Jurgen Rossi,1,diacritic
+0360,Aleksandr Nowak,Alexander Nowak,1,transliteration
+0361,Zenith Systems Inc,Zenith-Systems Inc.,1,punctuation
+0362,Cyberdyne International Co,Cyberdyne Intl Co,1,abbreviation
+0363,Halcyon Logistics Ltd,Halcyon-Logistics Ltd.,1,punctuation
+0364,Oscorp Logistics Limited,Oscorp Partners Corp,0,same_stem
+0365,Katherine Hernández,Kate Hernández,1,nickname
+0366,François Rossi,James Rossi,0,same_surname
+0367,Oscorp Systems Corp,Halcyon Holdings PLC,0,random
+0368,William Ivanov,Michael Ivanov,0,same_surname
+0369,Oscorp Systems Ltd,Oscorp Holdings Co,0,same_stem
+0370,Initech International LLC,Tyrell Systems Co,0,random
+0371,Evergreen Ventures LLC,Evergreen-Ventures LLC.,1,punctuation
+0372,Daniel García,D. García,1,initial
+0373,Vandelay International LLC,Northwind Holdings PLC,0,random
+0374,Evergreen Capital Limited,"Evergreen, Capital, Limited",1,punctuation
+0375,Cyberdyne International Inc,Cyberdyne Intl Inc,1,abbreviation
+0376,Meridian Ventures LLC,Meridian Logistics PLC,0,same_stem
+0377,Umbrella International PLC,Umbrella Intl PLC,1,abbreviation
+0378,William Kowalski,Bill Kowalski,1,nickname
+0379,Thomas Tanaka,Tom Tanaka,1,nickname
+0380,Michael Nowak,Mike Nowak,1,nickname
+0381,Evergreen International LLC,Evergreen Intl LLC,1,abbreviation
+0382,Vandelay Logistics Ltd,Vandelay Systems PLC,0,same_stem
+0383,Oscorp International Limited,Oscorp International Ltd,1,legal_suffix
+0384,Cyberdyne Systems Co,Cyberdyne Systems,1,legal_suffix
+0385,Oscorp Trading LLC,Oscorp-Trading LLC.,1,punctuation
+0386,Thomas Rossi,T. Rossi,1,initial
+0387,François Kowalski,Francois Kowalski,1,diacritic
+0388,Katherine Okafor,Katherine Dubois,0,same_first
+0389,Oscorp Capital PLC,Sergei Dubois,0,random
+0390,Evergreen Systems Ltd,"Evergreen, Systems, Ltd",1,punctuation
+0391,Wayne Capital Ltd,Wayne International PLC,0,same_stem
+0392,Stark Systems GmbH,Stark Logistics Corp,0,same_stem
+0393,Andrés Johnson,Andres Johnson,1,diacritic
+0394,Aleksandr Kowalski,A. Kowalski,1,initial
+0395,Cyberdyne Systems PLC,Laura Müller,0,random
+0396,Margaret Brennan,M. Brennan,1,initial
+0397,Vandelay International Inc,Vandelay Intl Inc,1,abbreviation
+0398,Katherine Alvarez,"Alvarez, Katherine",1,token_order
+0399,Evergreen Ventures PLC,Evergreen Ventures,1,legal_suffix
+0400,Zenith International Co,Zenith International,1,legal_suffix
+0401,Daniel Okafor,"Okafor, Daniel",1,token_order
+0402,Robert Smith,"Smith, Robert",1,token_order
+0403,Margaret Brennan,Maggie Brennan,1,nickname
+0404,Robert Nowak,R. Nowak,1,initial
+0405,Hannah Müller,Hannah Muller,1,diacritic
+0406,Wayne Logistics GmbH,Wayne Trading PLC,0,same_stem
+0407,Andrés Kaur,Andrés Hernández,0,same_first
+0408,Andrés Hernández,Zoë Hernández,0,same_surname
+0409,Hooli Partners Co,"Hooli, Partners, Co",1,punctuation
+0410,Aleksandr Rossi,Alexander Rossi,1,transliteration
+0411,Vandelay International Co,Vandelay Intl Co,1,abbreviation
+0412,Soylent Logistics Ltd,Soylent-Logistics Ltd.,1,punctuation
+0413,Łukasz Okafor,Ł. Okafor,1,initial
+0414,Sofia García,S. García,1,initial
+0415,Northwind Systems Inc,Northwind Systems Limited,1,legal_suffix
+0416,Vandelay Ventures PLC,"Vandelay, Ventures, PLC",1,punctuation
+0417,James Rossi,James Chen,0,same_first
+0418,Michael Müller,Mike Müller,1,nickname
+0419,Sofia Hernández,José Hernández,0,same_surname
+0420,Aleksandr Nowak,Aleksandr Hernández,0,same_first
+0421,François García,Elizabeth García,0,same_surname
+0422,Aleksandr Tanaka,Alexander Tanaka,1,transliteration
+0423,Andrés Chen,Andrés Brennan,0,same_first
+0424,Meridian Holdings Corp,Meridian Holdings,1,legal_suffix
+0425,Mohammed Hernández,"Hernández, Mohammed",1,token_order
+0426,Initech Holdings Limited,Initech-Holdings Limited.,1,punctuation
+0427,Soylent Systems PLC,Soylent Ventures Limited,0,same_stem
+0428,Sergei Rossi,"Rossi, Sergei",1,token_order
+0429,Zenith Capital Corp,Zenith Logistics Co,0,same_stem
+0430,Andrés Hernández,Andres Hernandez,1,diacritic
+0431,Zoë Müller,Zoe Muller,1,diacritic
+0432,Hooli Ventures Ltd,Hooli Ventures,1,legal_suffix
+0433,William Chen,William Alvarez,0,same_first
+0434,John Hernández,John Hernandez,1,diacritic
+0435,Łukasz Chen,Lukasz Chen,1,diacritic
+0436,Halcyon Logistics PLC,Hooli Capital Corp,0,random
